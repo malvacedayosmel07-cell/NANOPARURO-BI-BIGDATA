@@ -1,0 +1,1001 @@
+OrderID,CustomerID,NombreCliente,TipoCliente,ProductID,NombreProducto,Categoria,Subcategoria,FechaVenta,Ciudad,Estado,Region,CodigoPostal,SellerID,NombreVendedor,Cantidad,Precio,CostoFlete,FechaEntregaEstimada,FechaEntregaReal,Calificacion
+ORD-1005,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-05,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-09,2026-03-11,1.0
+ORD-1006,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-06,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-10,2026-03-12,3.0
+ORD-1007,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-08,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-15,2026-03-17,1.0
+ORD-1008,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-14,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-18,2026-03-20,1.0
+ORD-1009,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-15,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-19,2026-03-18,5.0
+ORD-1010,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-16,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-23,,
+ORD-1011,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-17,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-03-24,2026-03-24,5.0
+ORD-1012,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-18,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-25,2026-03-24,3.0
+ORD-1013,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-19,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-26,2026-03-31,3.0
+ORD-1014,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-20,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-24,2026-03-26,2.0
+ORD-1015,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-23,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-03-30,2026-03-30,
+ORD-1016,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-31,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-07,2026-04-06,5.0
+ORD-1017,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-02,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-06,2026-04-05,5.0
+ORD-1018,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-04,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-11,2026-04-10,4.0
+ORD-1019,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-06,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-13,2026-04-10,4.0
+ORD-1020,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-10,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-17,2026-04-16,5.0
+ORD-1021,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-10,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-14,2026-04-13,4.0
+ORD-1022,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-11,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-18,2026-04-17,4.0
+ORD-1023,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-13,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-20,2026-04-18,3.0
+ORD-1024,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-14,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-18,2026-04-18,5.0
+ORD-1025,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-14,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-21,2026-04-26,3.0
+ORD-1026,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-17,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-24,2026-04-24,5.0
+ORD-1027,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-18,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-25,2026-04-23,3.0
+ORD-1028,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-19,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-26,2026-04-24,5.0
+ORD-1029,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-22,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-04-29,2026-04-29,
+ORD-1030,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-24,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-28,2026-04-26,4.0
+ORD-1031,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-27,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-04,2026-05-05,2.0
+ORD-1032,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-30,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-07,2026-05-07,5.0
+ORD-1033,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-01,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-05,2026-05-04,3.0
+ORD-1034,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-02,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-09,2026-05-10,2.0
+ORD-1035,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-06,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,8.8,6.5,2026-05-13,2026-05-18,4.0
+ORD-1036,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-06,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-10,2026-05-10,4.0
+ORD-1037,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-08,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-12,2026-05-13,2.0
+ORD-1038,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-09,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-13,2026-05-13,4.0
+ORD-1039,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-09,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-13,,
+ORD-1040,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-12,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-19,2026-05-19,4.0
+ORD-1041,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-14,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-21,2026-05-20,3.0
+ORD-1042,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-15,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-22,2026-05-27,3.0
+ORD-1043,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-22,2026-05-22,5.0
+ORD-1044,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-17,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-21,2026-05-20,3.0
+ORD-1045,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-17,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-05-21,2026-05-20,5.0
+ORD-1046,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-19,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-26,2026-05-26,
+ORD-1047,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-20,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-24,2026-05-25,2.0
+ORD-1048,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-22,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-26,2026-05-27,2.0
+ORD-1049,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-23,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-27,2026-05-27,4.0
+ORD-1050,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-25,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-29,2026-05-30,
+ORD-1051,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-26,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-02,2026-06-07,2.0
+ORD-1052,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-26,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-30,2026-05-30,4.0
+ORD-1053,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-30,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-06,2026-06-09,4.0
+ORD-1054,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-31,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-07,2026-06-06,4.0
+ORD-1055,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-03,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-10,2026-06-07,3.0
+ORD-1056,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-04,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-11,2026-06-11,4.0
+ORD-1057,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-05,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-12,2026-06-12,5.0
+ORD-1058,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-06,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-13,2026-06-18,2.0
+ORD-1059,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-08,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-15,2026-06-13,5.0
+ORD-1060,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-09,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-16,2026-06-21,3.0
+ORD-1061,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-11,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-18,2026-06-21,2.0
+ORD-1062,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-11,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-15,2026-06-14,4.0
+ORD-1063,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-12,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-16,2026-06-18,1.0
+ORD-1064,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-13,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-20,2026-06-20,4.0
+ORD-1065,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-16,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-23,2026-06-26,3.0
+ORD-1066,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-17,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-21,2026-06-19,5.0
+ORD-1067,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-17,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-24,2026-06-25,1.0
+ORD-1068,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-20,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-24,2026-06-23,4.0
+ORD-1069,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-21,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-06-28,2026-06-29,1.0
+ORD-1070,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-23,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-06-27,,
+ORD-1071,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-25,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-02,2026-07-07,3.0
+ORD-1072,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-26,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-03,2026-07-06,2.0
+ORD-1073,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-27,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-04,2026-07-09,3.0
+ORD-1074,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-27,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-04,2026-07-01,4.0
+ORD-1005,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-05,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-09,2026-03-11,1.0
+ORD-1006,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-06,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-10,2026-03-12,3.0
+ORD-1007,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-08,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-15,2026-03-17,1.0
+ORD-1008,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-14,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-18,2026-03-20,1.0
+ORD-1009,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-15,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-19,2026-03-18,5.0
+ORD-1010,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-16,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-23,,
+ORD-1011,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-17,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-03-24,2026-03-24,5.0
+ORD-1012,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-18,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-25,2026-03-24,3.0
+ORD-1013,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-19,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-26,2026-03-31,3.0
+ORD-1014,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-20,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-24,2026-03-26,2.0
+ORD-1015,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-23,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-03-30,2026-03-30,
+ORD-1016,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-31,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-07,2026-04-06,5.0
+ORD-1017,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-02,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-06,2026-04-05,5.0
+ORD-1018,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-04,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-11,2026-04-10,4.0
+ORD-1019,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-06,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-13,2026-04-10,4.0
+ORD-1020,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-10,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-17,2026-04-16,5.0
+ORD-1021,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-10,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-14,2026-04-13,4.0
+ORD-1022,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-11,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-18,2026-04-17,4.0
+ORD-1023,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-13,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-20,2026-04-18,3.0
+ORD-1024,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-14,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-18,2026-04-18,5.0
+ORD-1025,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-14,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-21,2026-04-26,3.0
+ORD-1026,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-17,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-24,2026-04-24,5.0
+ORD-1027,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-18,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-25,2026-04-23,3.0
+ORD-1028,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-19,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-26,2026-04-24,5.0
+ORD-1029,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-22,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-04-29,2026-04-29,
+ORD-1030,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-24,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-28,2026-04-26,4.0
+ORD-1031,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-27,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-04,2026-05-05,2.0
+ORD-1032,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-30,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-07,2026-05-07,5.0
+ORD-1033,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-01,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-05,2026-05-04,3.0
+ORD-1034,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-02,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-09,2026-05-10,2.0
+ORD-1035,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-06,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,8.8,6.5,2026-05-13,2026-05-18,4.0
+ORD-1036,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-06,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-10,2026-05-10,4.0
+ORD-1037,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-08,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-12,2026-05-13,2.0
+ORD-1038,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-09,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-13,2026-05-13,4.0
+ORD-1039,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-09,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-13,,
+ORD-1040,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-12,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-19,2026-05-19,4.0
+ORD-1041,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-14,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-21,2026-05-20,3.0
+ORD-1042,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-15,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-22,2026-05-27,3.0
+ORD-1043,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-22,2026-05-22,5.0
+ORD-1044,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-17,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-21,2026-05-20,3.0
+ORD-1045,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-17,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-05-21,2026-05-20,5.0
+ORD-1046,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-19,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-26,2026-05-26,
+ORD-1047,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-20,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-24,2026-05-25,2.0
+ORD-1048,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-22,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-26,2026-05-27,2.0
+ORD-1049,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-23,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-27,2026-05-27,4.0
+ORD-1050,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-25,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-29,2026-05-30,
+ORD-1051,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-26,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-02,2026-06-07,2.0
+ORD-1052,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-26,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-30,2026-05-30,4.0
+ORD-1053,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-30,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-06,2026-06-09,4.0
+ORD-1054,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-31,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-07,2026-06-06,4.0
+ORD-1055,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-03,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-10,2026-06-07,3.0
+ORD-1056,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-04,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-11,2026-06-11,4.0
+ORD-1057,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-05,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-12,2026-06-12,5.0
+ORD-1058,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-06,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-13,2026-06-18,2.0
+ORD-1059,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-08,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-15,2026-06-13,5.0
+ORD-1060,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-09,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-16,2026-06-21,3.0
+ORD-1061,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-11,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-18,2026-06-21,2.0
+ORD-1062,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-11,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-15,2026-06-14,4.0
+ORD-1063,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-12,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-16,2026-06-18,1.0
+ORD-1064,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-13,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-20,2026-06-20,4.0
+ORD-1065,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-16,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-23,2026-06-26,3.0
+ORD-1066,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-17,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-21,2026-06-19,5.0
+ORD-1067,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-17,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-24,2026-06-25,1.0
+ORD-1068,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-20,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-24,2026-06-23,4.0
+ORD-1069,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-21,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-06-28,2026-06-29,1.0
+ORD-1070,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-23,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-06-27,,
+ORD-1071,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-25,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-02,2026-07-07,3.0
+ORD-1072,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-26,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-03,2026-07-06,2.0
+ORD-1073,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-27,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-04,2026-07-09,3.0
+ORD-1074,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-27,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-04,2026-07-01,4.0
+ORD-1001,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-01,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-03-06,2026-03-05,5.0
+ORD-1002,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-02,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-07,2026-03-09,3.0
+ORD-1003,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-03,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-08,2026-03-07,4.0
+ORD-1004,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-04,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-10,2026-03-14,2.0
+ORD-1001,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-01,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-03-06,2026-03-05,5.0
+ORD-1002,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-02,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-07,2026-03-09,3.0
+ORD-1003,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-03,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-08,2026-03-07,4.0
+ORD-1004,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-04,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-10,2026-03-14,2.0
+ORD-1075,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-22,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-05-29,2026-05-29,4.0
+ORD-1076,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-14,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-21,2026-04-18,4.0
+ORD-1077,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-07,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-12,2026-03-14,3.0
+ORD-1078,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-14,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-21,2026-06-24,3.0
+ORD-1079,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-12,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-19,2026-04-24,3.0
+ORD-1080,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-30,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-07,2026-05-05,5.0
+ORD-1081,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-02-23,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-02,2026-03-04,1.0
+ORD-1082,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-23,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-30,2026-04-30,5.0
+ORD-1083,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-27,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-03,2026-06-03,5.0
+ORD-1084,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-21,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-02-25,2026-02-27,3.0
+ORD-1085,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-03,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-10,2026-05-11,2.0
+ORD-1086,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-30,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-06-06,2026-06-11,3.0
+ORD-1087,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-13,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-17,2026-03-19,3.0
+ORD-1088,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-28,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-07-02,2026-07-01,4.0
+ORD-1089,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-20,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-27,2026-06-27,4.0
+ORD-1090,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-23,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-30,2026-05-05,3.0
+ORD-1091,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-08,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-12,2026-05-13,2.0
+ORD-1092,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-30,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-03,2026-06-02,4.0
+ORD-1093,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-28,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-05-05,2026-05-05,5.0
+ORD-1094,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-28,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-04,2026-06-07,4.0
+ORD-1095,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-12,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-16,2026-06-18,1.0
+ORD-1096,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-22,2026-05-22,
+ORD-1097,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-03,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-10,2026-06-10,4.0
+ORD-1098,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-19,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-26,2026-04-23,4.0
+ORD-1099,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-26,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-30,2026-06-28,5.0
+ORD-1100,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-21,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-25,2026-06-23,5.0
+ORD-1101,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-23,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-05-30,2026-06-04,2.0
+ORD-1102,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-27,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-07-01,2026-06-29,5.0
+ORD-1103,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-04,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-11,2026-06-08,3.0
+ORD-1104,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-06,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-13,2026-06-11,5.0
+ORD-1105,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-18,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-22,2026-06-21,4.0
+ORD-1106,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-02-28,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-07,2026-03-09,1.0
+ORD-1107,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-21,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-05-28,2026-05-25,3.0
+ORD-1108,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-19,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-03-26,2026-03-26,5.0
+ORD-1109,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-26,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-05-03,2026-05-08,3.0
+ORD-1110,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-17,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-02-22,2026-02-21,4.0
+ORD-1111,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-26,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-02,2026-06-02,5.0
+ORD-1112,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-21,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-28,2026-04-27,4.0
+ORD-1113,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-07,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-11,2026-03-13,1.0
+ORD-1114,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-17,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-24,2026-06-24,4.0
+ORD-1115,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-25,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-01,2026-03-31,4.0
+ORD-1116,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-27,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-03,2026-04-08,3.0
+ORD-1117,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-11,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-18,2026-06-18,5.0
+ORD-1118,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-01,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-05,2026-03-07,3.0
+ORD-1119,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-31,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-07,2026-06-07,4.0
+ORD-1120,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-16,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-03-21,2026-03-20,5.0
+ORD-1121,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-20,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-24,2026-05-25,2.0
+ORD-1122,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-30,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-04-06,2026-04-05,3.0
+ORD-1123,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-01,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-08,2026-06-13,2.0
+ORD-1124,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-18,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-22,,
+ORD-1125,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-20,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-27,2026-05-27,4.0
+ORD-1126,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-22,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-05-29,2026-05-28,4.0
+ORD-1127,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-10,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-14,2026-03-16,1.0
+ORD-1128,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-05,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-09,2026-03-11,3.0
+ORD-1129,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-16,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-23,,
+ORD-1130,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-23,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-05-30,2026-06-04,2.0
+ORD-1131,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-15,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-19,2026-03-21,1.0
+ORD-1132,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-26,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-02,2026-06-07,2.0
+ORD-1133,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-25,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-02,2026-07-03,1.0
+ORD-1134,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-17,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-24,2026-04-23,4.0
+ORD-1135,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-04,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-06-08,2026-06-09,2.0
+ORD-1136,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-17,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-21,2026-05-21,4.0
+ORD-1137,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-02-28,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-06,2026-03-10,2.0
+ORD-1138,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-07-01,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-07-05,2026-07-03,5.0
+ORD-1139,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-01,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-08,2026-04-07,4.0
+ORD-1140,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-21,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-25,2026-05-25,4.0
+ORD-1141,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-19,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-26,2026-04-23,4.0
+ORD-1142,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-26,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-03,2026-03-05,3.0
+ORD-1143,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-04,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-08,2026-06-06,5.0
+ORD-1144,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-16,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-20,2026-05-19,3.0
+ORD-1145,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-14,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-21,2026-06-21,5.0
+ORD-1146,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-09,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-16,2026-04-14,5.0
+ORD-1147,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-23,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-27,2026-04-25,4.0
+ORD-1148,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-02,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-09,2026-06-09,4.0
+ORD-1149,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-23,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-05-27,2026-05-26,5.0
+ORD-1150,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-30,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-04,2026-05-03,3.0
+ORD-1151,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-01,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-08,2026-04-05,4.0
+ORD-1152,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-15,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-19,2026-05-19,4.0
+ORD-1153,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-23,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-06-30,2026-07-01,1.0
+ORD-1154,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-06,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-03-11,2026-03-10,5.0
+ORD-1155,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-02,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-09,2026-04-14,3.0
+ORD-1156,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-03,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-07,2026-03-09,1.0
+ORD-1157,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-07,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-14,2026-03-13,3.0
+ORD-1158,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-27,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-04,2026-07-05,1.0
+ORD-1159,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-27,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-04-03,2026-04-03,
+ORD-1160,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-24,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-31,2026-03-30,3.0
+ORD-1161,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-27,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-01,,
+ORD-1162,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-03,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-07,,
+ORD-1163,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-16,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-20,2026-05-21,2.0
+ORD-1164,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-25,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-29,2026-03-28,5.0
+ORD-1165,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-05-19,2026-05-18,5.0
+ORD-1166,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-09,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-16,2026-05-16,5.0
+ORD-1167,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-28,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-04-04,2026-04-04,5.0
+ORD-1168,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-28,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-05,2026-03-04,4.0
+ORD-1169,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-14,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-19,2026-03-21,3.0
+ORD-1170,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-24,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-31,2026-03-30,5.0
+ORD-1171,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-01,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-05,2026-05-05,4.0
+ORD-1172,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-14,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-18,2026-05-19,2.0
+ORD-1173,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-30,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-06-03,2026-06-03,4.0
+ORD-1174,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-07,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-14,2026-04-12,3.0
+ORD-1175,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-27,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-07-01,2026-06-29,5.0
+ORD-1176,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-05,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-12,2026-05-11,3.0
+ORD-1177,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-31,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-06-04,2026-06-05,2.0
+ORD-1178,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-24,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-04-28,,
+ORD-1179,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-30,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-07-07,2026-07-08,1.0
+ORD-1180,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-04,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-11,2026-06-16,2.0
+ORD-1181,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-17,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-24,2026-03-26,1.0
+ORD-1182,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-10,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-14,2026-03-16,1.0
+ORD-1183,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-14,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-18,2026-03-17,5.0
+ORD-1184,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-10,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-17,2026-04-16,4.0
+ORD-1185,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-20,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-04-27,2026-04-28,2.0
+ORD-1186,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-28,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-04,2026-04-09,3.0
+ORD-1187,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-08,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-15,2026-04-12,4.0
+ORD-1188,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-18,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-25,2026-05-25,
+ORD-1189,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-03,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-10,2026-06-07,3.0
+ORD-1190,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-19,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-26,2026-06-27,1.0
+ORD-1191,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-21,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-05-28,2026-05-28,4.0
+ORD-1192,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-03,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-07,2026-03-09,1.0
+ORD-1193,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-10,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-17,2026-04-15,3.0
+ORD-1194,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-25,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-01,2026-03-29,4.0
+ORD-1195,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-18,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-22,2026-05-23,2.0
+ORD-1196,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-06,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-10,2026-05-09,3.0
+ORD-1197,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-17,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-24,2026-05-24,4.0
+ORD-1198,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-01,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-05,2026-04-04,5.0
+ORD-1199,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-17,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-21,2026-05-21,4.0
+ORD-1200,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-03,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-03-08,2026-03-07,5.0
+ORD-1201,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-30,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-03,2026-06-05,1.0
+ORD-1202,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-08,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-15,2026-05-15,5.0
+ORD-1203,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-25,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-06-29,,
+ORD-1204,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-23,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-30,2026-05-30,
+ORD-1205,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-25,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-29,2026-05-29,4.0
+ORD-1206,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-19,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-23,2026-06-21,5.0
+ORD-1207,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-29,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-05,2026-06-08,2.0
+ORD-1208,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-18,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-25,,
+ORD-1209,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-09,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-16,2026-05-16,5.0
+ORD-1210,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-24,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-01,2026-05-01,5.0
+ORD-1211,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-25,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-29,2026-05-30,2.0
+ORD-1212,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-17,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-04-24,2026-04-25,2.0
+ORD-1213,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-12,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-16,2026-06-14,5.0
+ORD-1214,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-15,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-19,2026-06-17,5.0
+ORD-1215,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-20,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-24,2026-03-26,1.0
+ORD-1216,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-18,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-04-25,2026-04-26,2.0
+ORD-1217,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-10,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-14,2026-06-12,5.0
+ORD-1218,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-05,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-12,2026-03-14,1.0
+ORD-1219,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-12,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-19,2026-07-16,4.0
+ORD-1220,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-13,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-18,2026-03-20,3.0
+ORD-1221,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-13,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-04-20,2026-04-21,2.0
+ORD-1222,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-11,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-18,2026-03-23,3.0
+ORD-1223,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-27,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-07-01,2026-06-29,5.0
+ORD-1224,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-30,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-07,2026-05-06,3.0
+ORD-1225,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-21,2026-06-18,3.0
+ORD-1226,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-15,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-19,2026-05-20,2.0
+ORD-1227,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-02,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-09,2026-05-07,5.0
+ORD-1228,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-06,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-10,2026-06-12,1.0
+ORD-1229,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-04,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-08,2026-05-08,4.0
+ORD-1230,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-09,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-16,2026-06-16,4.0
+ORD-1231,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-05,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-09,2026-06-07,5.0
+ORD-1232,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-13,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-17,2026-06-16,4.0
+ORD-1233,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-04,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-11,2026-06-11,4.0
+ORD-1234,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-09,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-16,2026-04-15,5.0
+ORD-1235,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-30,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-06,2026-06-06,5.0
+ORD-1236,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-11,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-15,2026-03-17,3.0
+ORD-1237,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-05,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-12,2026-03-14,1.0
+ORD-1238,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-06,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-13,2026-06-18,3.0
+ORD-1239,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-09,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-13,2026-06-15,1.0
+ORD-1240,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-16,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-20,2026-03-22,3.0
+ORD-1241,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-28,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-04,2026-03-06,3.0
+ORD-1242,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-27,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-03,2026-06-08,2.0
+ORD-1243,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-28,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-04,2026-03-06,1.0
+ORD-1244,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-29,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-05,2026-04-03,3.0
+ORD-1245,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-22,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-02-26,2026-02-28,3.0
+ORD-1246,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-23,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-05-30,2026-05-30,5.0
+ORD-1247,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-30,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-06-03,2026-06-04,2.0
+ORD-1248,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-13,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-17,2026-05-17,4.0
+ORD-1249,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-03,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-10,2026-07-07,4.0
+ORD-1250,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-05,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-09,2026-05-09,4.0
+ORD-1251,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-07-03,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-10,2026-07-13,2.0
+ORD-1252,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-28,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-04,2026-06-02,5.0
+ORD-1253,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-21,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-28,2026-07-03,3.0
+ORD-1254,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-10,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-14,2026-04-13,4.0
+ORD-1255,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-29,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-06-05,2026-06-10,3.0
+ORD-1256,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-08,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-15,2026-04-13,5.0
+ORD-1257,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-27,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-04,2026-07-09,3.0
+ORD-1258,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-03,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-10,2026-07-07,4.0
+ORD-1259,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-23,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-03-30,2026-03-30,
+ORD-1260,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-08,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-15,2026-04-14,5.0
+ORD-1261,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-21,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-02-26,2026-02-25,4.0
+ORD-1262,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-08,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-12,2026-06-14,1.0
+ORD-1263,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-19,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-06-26,2026-06-23,4.0
+ORD-1264,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-02,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-09,2026-03-11,1.0
+ORD-1265,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-20,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-24,2026-04-24,5.0
+ORD-1266,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-16,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-20,2026-06-22,1.0
+ORD-1267,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-22,2026-05-22,4.0
+ORD-1268,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-09,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-16,2026-04-14,3.0
+ORD-1269,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-09,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-16,2026-07-21,3.0
+ORD-1270,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-31,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-07,2026-04-05,3.0
+ORD-1271,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-09,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-13,2026-04-13,5.0
+ORD-1272,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-02-17,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-02-22,2026-02-21,5.0
+ORD-1273,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-30,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-06,2026-06-06,4.0
+ORD-1274,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-22,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-26,2026-05-27,2.0
+ORD-1275,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-13,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-17,2026-05-16,3.0
+ORD-1276,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-28,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-04,2026-06-04,5.0
+ORD-1277,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-05,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-09,2026-03-11,1.0
+ORD-1278,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-29,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-04-05,2026-04-05,
+ORD-1279,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-10,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-17,2026-06-20,2.0
+ORD-1280,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-24,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-05-31,2026-05-30,4.0
+ORD-1281,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-26,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-03,2026-05-01,3.0
+ORD-1282,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-21,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,8.8,6.5,2026-05-28,2026-06-02,4.0
+ORD-1283,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-12,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-19,2026-05-19,
+ORD-1284,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-26,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-04-02,2026-04-02,5.0
+ORD-1285,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-03,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-10,2026-04-09,5.0
+ORD-1286,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-20,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-27,2026-06-27,4.0
+ORD-1287,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-15,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-19,2026-03-21,3.0
+ORD-1288,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-03,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-07,2026-03-09,1.0
+ORD-1289,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-02,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-06-06,2026-06-06,4.0
+ORD-1290,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-24,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-31,2026-03-30,5.0
+ORD-1291,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-21,2026-06-26,3.0
+ORD-1292,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-01,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-08,2026-05-07,3.0
+ORD-1293,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-04,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-08,2026-05-08,4.0
+ORD-1294,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-31,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-07,2026-04-12,3.0
+ORD-1295,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-01,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-08,2026-04-06,3.0
+ORD-1296,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-25,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-29,2026-05-29,4.0
+ORD-1297,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-14,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-21,2026-03-23,1.0
+ORD-1298,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-05,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-09,2026-04-09,5.0
+ORD-1299,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-26,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-03,2026-05-01,5.0
+ORD-1300,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-31,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-07,2026-06-12,2.0
+ORD-1301,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-18,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-22,2026-05-23,2.0
+ORD-1302,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-21,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-28,2026-04-26,5.0
+ORD-1303,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-03,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-08,2026-03-10,3.0
+ORD-1304,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-02,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-09,2026-05-09,4.0
+ORD-1305,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-14,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-21,2026-05-26,3.0
+ORD-1306,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-03,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-10,2026-05-10,
+ORD-1307,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-27,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-03,2026-04-02,4.0
+ORD-1308,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-07-01,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-05,,
+ORD-1309,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-06,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-13,2026-06-18,2.0
+ORD-1310,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-16,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-20,,
+ORD-1311,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-21,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-28,2026-07-01,3.0
+ORD-1312,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-05-19,2026-05-18,5.0
+ORD-1313,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-02,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-06,2026-05-07,2.0
+ORD-1314,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-30,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-07,2026-07-10,2.0
+ORD-1315,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-27,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-01,2026-05-02,2.0
+ORD-1316,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-07,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-14,2026-04-13,4.0
+ORD-1317,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-01,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-08,2026-04-13,3.0
+ORD-1318,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-31,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-06-04,2026-06-04,4.0
+ORD-1319,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-18,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-22,2026-04-22,5.0
+ORD-1320,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-05,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-12,2026-03-11,3.0
+ORD-1321,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-25,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-04-01,2026-04-01,5.0
+ORD-1322,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-22,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-06-29,2026-07-04,3.0
+ORD-1323,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-19,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-23,2026-04-22,4.0
+ORD-1324,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-24,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-04-28,2026-04-29,2.0
+ORD-1325,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-16,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-20,2026-05-20,4.0
+ORD-1326,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-12,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-16,2026-06-18,1.0
+ORD-1327,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-07,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-14,2026-04-14,5.0
+ORD-1328,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-27,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-04,2026-05-05,2.0
+ORD-1329,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-20,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-27,2026-06-01,3.0
+ORD-1330,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-23,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-05-30,2026-05-27,3.0
+ORD-1331,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-12,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-19,2026-06-24,2.0
+ORD-1332,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-06,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-13,2026-03-12,3.0
+ORD-1333,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-17,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-04-24,2026-04-25,2.0
+ORD-1334,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-30,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-07,2026-05-08,2.0
+ORD-1335,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-23,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-30,2026-05-05,3.0
+ORD-1336,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-22,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-04-29,2026-04-30,2.0
+ORD-1337,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-24,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-01,2026-05-01,5.0
+ORD-1338,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-03,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-07-07,2026-07-06,4.0
+ORD-1339,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-12,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-19,2026-07-24,3.0
+ORD-1340,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-19,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-26,2026-06-29,3.0
+ORD-1341,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-24,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-28,2026-05-28,4.0
+ORD-1342,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-08,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-15,2026-04-13,3.0
+ORD-1343,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-17,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-21,2026-03-23,1.0
+ORD-1344,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-12,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-16,,
+ORD-1345,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-18,2026-06-17,4.0
+ORD-1346,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-15,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-05-22,2026-05-25,4.0
+ORD-1347,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-30,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-03,2026-04-02,4.0
+ORD-1348,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-05,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-06-09,2026-06-10,2.0
+ORD-1349,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-29,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-06,2026-05-07,2.0
+ORD-1350,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-24,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-28,2026-05-29,
+ORD-1351,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-15,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-22,,
+ORD-1352,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-23,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-30,2026-05-29,3.0
+ORD-1353,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-06,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-13,2026-04-11,5.0
+ORD-1354,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-12,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-16,2026-05-17,
+ORD-1355,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-29,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-05,2026-06-05,5.0
+ORD-1356,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-13,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-20,2026-06-20,4.0
+ORD-1357,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-22,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-29,2026-06-30,1.0
+ORD-1358,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-06,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-10,2026-05-10,4.0
+ORD-1359,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-06,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-10,2026-05-11,2.0
+ORD-1360,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-09,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-16,2026-07-21,3.0
+ORD-1361,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-31,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-07,2026-04-06,4.0
+ORD-1362,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-24,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-01,2026-05-01,
+ORD-1363,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-07,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-14,2026-06-19,2.0
+ORD-1364,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-10,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-14,2026-06-13,4.0
+ORD-1365,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-05,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-12,2026-07-17,3.0
+ORD-1366,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-18,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-22,2026-05-23,
+ORD-1367,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-03,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-10,2026-05-08,5.0
+ORD-1368,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-01,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-05,2026-05-05,4.0
+ORD-1369,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-27,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-03,2026-06-08,2.0
+ORD-1370,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-19,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-26,2026-04-24,3.0
+ORD-1371,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-07-04,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-08,,
+ORD-1372,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-25,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-02,2026-05-03,2.0
+ORD-1373,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-27,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-03,2026-03-05,3.0
+ORD-1374,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-26,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-03-30,2026-03-29,4.0
+ORD-1375,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-04,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-08,2026-05-09,2.0
+ORD-1376,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-29,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-05,2026-04-10,3.0
+ORD-1377,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-05,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-09,2026-05-10,2.0
+ORD-1378,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-07,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-06-11,2026-06-11,4.0
+ORD-1379,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-16,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-23,2026-05-23,5.0
+ORD-1380,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-08,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-15,2026-05-15,
+ORD-1381,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-18,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-22,2026-04-20,4.0
+ORD-1382,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-02,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-09,2026-06-08,4.0
+ORD-1383,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-16,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-04-23,2026-04-23,
+ORD-1384,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-07,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-14,2026-04-12,5.0
+ORD-1385,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-07,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-11,2026-04-10,5.0
+ORD-1386,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-18,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-25,2026-06-25,4.0
+ORD-1387,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-05,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-03-12,2026-03-12,5.0
+ORD-1388,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-04,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-11,2026-06-14,2.0
+ORD-1389,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-04,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-11,2026-05-11,4.0
+ORD-1390,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-28,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-06-01,2026-06-01,4.0
+ORD-1391,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-21,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-25,2026-04-25,5.0
+ORD-1392,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-28,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-07-05,2026-07-06,1.0
+ORD-1393,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-01,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-04-08,2026-04-07,3.0
+ORD-1394,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-18,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-25,2026-04-24,5.0
+ORD-1395,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-29,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-05,2026-04-04,4.0
+ORD-1396,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-25,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-01,2026-03-29,4.0
+ORD-1397,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-27,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-01,,
+ORD-1398,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-19,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-23,2026-05-23,4.0
+ORD-1399,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-09,2026-07-10,1.0
+ORD-1400,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-26,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-02,2026-05-30,3.0
+ORD-1401,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-14,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-04-21,2026-04-21,
+ORD-1402,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-28,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-01,2026-05-31,4.0
+ORD-1403,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-06,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-13,2026-06-14,1.0
+ORD-1404,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-19,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-23,2026-06-21,5.0
+ORD-1405,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-18,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-25,2026-04-25,5.0
+ORD-1406,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-07,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-11,2026-06-10,4.0
+ORD-1407,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-05,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-09,2026-06-08,4.0
+ORD-1408,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-06-09,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-16,2026-06-19,4.0
+ORD-1409,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-03,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-10,2026-06-10,4.0
+ORD-1410,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-29,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-06-05,2026-06-05,
+ORD-1411,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-11,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-18,2026-07-15,4.0
+ORD-1412,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-31,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-07,2026-04-04,4.0
+ORD-1413,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-28,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-04,2026-06-09,2.0
+ORD-1414,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-27,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-07-04,2026-07-04,4.0
+ORD-1415,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-22,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-29,2026-03-28,3.0
+ORD-1416,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-30,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-06,2026-06-06,5.0
+ORD-1417,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-17,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-24,2026-06-24,4.0
+ORD-1418,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-15,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-19,2026-03-18,5.0
+ORD-1419,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-07-09,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-16,2026-07-19,2.0
+ORD-1420,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-08,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-15,,
+ORD-1421,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-10,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-17,2026-06-22,2.0
+ORD-1422,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-22,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-29,2026-06-27,5.0
+ORD-1423,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-07,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-11,2026-05-10,3.0
+ORD-1424,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-25,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-01,2026-06-01,4.0
+ORD-1425,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-11,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-18,2026-04-17,5.0
+ORD-1426,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-03-19,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-03-23,2026-03-22,5.0
+ORD-1427,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-26,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-03,2026-05-04,2.0
+ORD-1428,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-11,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-18,2026-04-16,3.0
+ORD-1429,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-25,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-29,2026-04-28,4.0
+ORD-1430,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-09,2026-07-10,1.0
+ORD-1431,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-09,2026-04-07,3.0
+ORD-1432,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-23,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-27,2026-06-26,4.0
+ORD-1433,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-26,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-02,2026-05-31,5.0
+ORD-1434,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-25,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-29,2026-06-27,5.0
+ORD-1435,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-29,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-06,2026-05-04,3.0
+ORD-1436,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-31,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-07,2026-04-12,3.0
+ORD-1437,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-22,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-29,2026-03-28,5.0
+ORD-1438,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-17,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-21,2026-03-23,1.0
+ORD-1439,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-30,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-03,2026-06-02,4.0
+ORD-1440,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-06,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-10,2026-03-12,1.0
+ORD-1441,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-08,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-12,2026-05-12,4.0
+ORD-1442,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-20,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-24,2026-05-24,4.0
+ORD-1443,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-18,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-02-22,2026-02-24,1.0
+ORD-1444,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-18,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-25,2026-04-24,5.0
+ORD-1445,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-11,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-18,2026-06-21,3.0
+ORD-1446,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-25,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-29,2026-06-28,4.0
+ORD-1447,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-14,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-21,2026-06-22,1.0
+ORD-1448,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-23,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-30,2026-07-05,3.0
+ORD-1449,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-29,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-05-06,2026-05-06,5.0
+ORD-1450,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-12,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-06-19,2026-06-24,3.0
+ORD-1451,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-01,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-05-05,2026-05-03,4.0
+ORD-1452,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-18,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-25,2026-04-24,5.0
+ORD-1453,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-30,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-06,2026-06-03,3.0
+ORD-1454,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-04,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-11,2026-06-14,2.0
+ORD-1455,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-16,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-04-20,2026-04-19,3.0
+ORD-1456,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-11,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-18,2026-07-23,3.0
+ORD-1457,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-09,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-16,2026-06-21,2.0
+ORD-1458,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-09,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-13,2026-06-11,5.0
+ORD-1459,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-12,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-19,2026-06-24,3.0
+ORD-1460,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-29,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-05,2026-04-04,5.0
+ORD-1461,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-13,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-17,2026-05-17,4.0
+ORD-1462,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-25,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-01,2026-06-01,5.0
+ORD-1463,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-20,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-24,2026-05-25,2.0
+ORD-1464,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-07,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-14,2026-04-12,3.0
+ORD-1465,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-28,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-04-01,2026-04-03,2.0
+ORD-1466,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-17,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-24,2026-06-29,3.0
+ORD-1467,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-05,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-09,2026-05-09,4.0
+ORD-1468,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-07,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-14,2026-06-14,4.0
+ORD-1469,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-27,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-31,2026-04-02,2.0
+ORD-1470,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-25,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-05-02,2026-04-30,3.0
+ORD-1471,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-28,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-01,2026-05-31,4.0
+ORD-1472,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-24,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-02-28,2026-03-02,1.0
+ORD-1473,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-20,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-27,2026-07-02,3.0
+ORD-1474,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-08,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-12,2026-03-14,1.0
+ORD-1475,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-25,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-05-02,2026-05-01,5.0
+ORD-1476,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-28,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-05,2026-05-03,5.0
+ORD-1477,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-28,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-04,2026-03-06,3.0
+ORD-1478,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-21,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-25,2026-05-25,4.0
+ORD-1479,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-19,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-26,2026-04-24,5.0
+ORD-1480,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-31,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-07,2026-04-06,5.0
+ORD-1481,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-29,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-05,2026-06-04,4.0
+ORD-1482,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-28,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-02,,
+ORD-1483,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-21,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-25,2026-05-26,2.0
+ORD-1484,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-23,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-04-27,2026-04-28,2.0
+ORD-1485,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-06,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-13,2026-06-16,3.0
+ORD-1486,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-26,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-02,2026-05-30,3.0
+ORD-1487,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-13,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-17,2026-05-18,2.0
+ORD-1488,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-20,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-27,2026-03-26,5.0
+ORD-1489,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-10,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-06-17,2026-06-22,3.0
+ORD-1490,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-27,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-07-04,2026-07-05,1.0
+ORD-1491,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-23,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-27,2026-05-28,2.0
+ORD-1492,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-05,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-09,2026-05-08,3.0
+ORD-1493,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-02-26,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-04,2026-03-08,2.0
+ORD-1494,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-20,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-24,2026-05-25,2.0
+ORD-1495,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-04,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-06-08,2026-06-09,2.0
+ORD-1496,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-07,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-11,2026-05-10,3.0
+ORD-1497,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-10,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-14,2026-04-13,5.0
+ORD-1498,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-03,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-10,2026-04-09,5.0
+ORD-1499,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-22,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-26,2026-05-27,
+ORD-1500,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-25,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-01,2026-03-03,3.0
+ORD-1501,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-20,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-24,,
+ORD-1502,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-27,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-04-03,2026-04-02,3.0
+ORD-1503,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-09,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-13,2026-04-11,4.0
+ORD-1504,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-11,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-17,2026-03-21,2.0
+ORD-1505,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-26,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-04-30,2026-04-30,4.0
+ORD-1506,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-24,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-03-31,2026-03-31,5.0
+ORD-1507,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-07-06,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-13,2026-07-16,2.0
+ORD-1508,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-05-31,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-04,2026-06-03,4.0
+ORD-1509,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-29,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-03,2026-05-02,3.0
+ORD-1510,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-30,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-07,2026-05-07,4.0
+ORD-1511,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-16,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-23,2026-04-28,3.0
+ORD-1512,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-25,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-06-01,2026-06-01,4.0
+ORD-1513,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-07,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-11,2026-03-13,2.0
+ORD-1514,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-28,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-05,2026-03-04,4.0
+ORD-1515,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-04,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-11,2026-05-09,5.0
+ORD-1516,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-18,2026-06-17,4.0
+ORD-1517,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-19,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-05-26,2026-05-29,4.0
+ORD-1518,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-12,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-19,2026-05-19,4.0
+ORD-1519,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-19,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-26,2026-04-24,5.0
+ORD-1520,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-23,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-30,2026-04-28,3.0
+ORD-1521,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-11,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-15,2026-06-13,5.0
+ORD-1522,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-28,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-06-04,2026-06-03,3.0
+ORD-1523,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-01,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-08,2026-04-07,5.0
+ORD-1524,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-01,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-08,2026-06-06,5.0
+ORD-1525,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-16,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-20,2026-04-19,5.0
+ORD-1526,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-01,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-08,2026-05-06,3.0
+ORD-1527,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-02,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-09,2026-05-10,2.0
+ORD-1528,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-26,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-03-30,2026-03-29,4.0
+ORD-1529,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-20,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-24,2026-06-22,5.0
+ORD-1530,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-04,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-08,2026-04-07,5.0
+ORD-1531,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-01,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-05,2026-06-07,1.0
+ORD-1532,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-17,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-24,2026-04-22,3.0
+ORD-1533,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-06-10,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-17,2026-06-20,4.0
+ORD-1534,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-19,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-26,2026-03-25,5.0
+ORD-1535,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-23,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-30,2026-07-03,3.0
+ORD-1536,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-09,2026-04-07,3.0
+ORD-1537,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-27,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-03,2026-04-08,3.0
+ORD-1538,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-02-26,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-03-03,2026-03-02,5.0
+ORD-1539,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-15,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-04-22,2026-04-22,5.0
+ORD-1540,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-18,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-25,2026-06-25,4.0
+ORD-1541,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-31,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-07,2026-04-06,5.0
+ORD-1542,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-30,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-07,2026-07-12,3.0
+ORD-1543,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-21,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-28,2026-03-27,5.0
+ORD-1544,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-05,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-12,2026-05-12,
+ORD-1545,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-11,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-18,2026-06-18,4.0
+ORD-1546,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-14,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-21,2026-06-21,5.0
+ORD-1547,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-16,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-04-23,2026-04-21,3.0
+ORD-1548,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-09,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-16,2026-04-15,5.0
+ORD-1549,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-15,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-22,2026-06-25,2.0
+ORD-1550,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-24,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-31,2026-05-31,5.0
+ORD-1551,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-16,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-23,2026-06-23,5.0
+ORD-1552,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-04,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-11,2026-05-11,
+ORD-1553,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-16,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-20,2026-06-19,4.0
+ORD-1554,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-03,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-10,2026-05-10,5.0
+ORD-1555,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-28,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-04,2026-04-03,4.0
+ORD-1556,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-25,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-29,2026-03-28,5.0
+ORD-1557,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-01,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-05,,
+ORD-1558,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-20,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-27,2026-04-26,4.0
+ORD-1559,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-18,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-25,2026-03-30,3.0
+ORD-1560,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-02-24,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-02,2026-03-06,2.0
+ORD-1561,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-06,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-10,2026-06-09,4.0
+ORD-1562,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-11,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-15,2026-04-14,4.0
+ORD-1563,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-25,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-04-01,2026-04-01,5.0
+ORD-1564,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-28,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-06-01,2026-06-02,
+ORD-1565,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-15,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-19,2026-04-18,5.0
+ORD-1566,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-28,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-06-01,2026-05-31,3.0
+ORD-1567,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-27,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-06-03,2026-06-03,
+ORD-1568,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-22,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-29,2026-04-03,3.0
+ORD-1569,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-24,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-05-31,2026-05-30,4.0
+ORD-1570,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-24,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-01,2026-05-02,2.0
+ORD-1571,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-11,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-06-15,,
+ORD-1572,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-11,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-15,2026-03-14,5.0
+ORD-1573,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-14,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-18,2026-05-17,3.0
+ORD-1574,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-12,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-19,2026-05-18,3.0
+ORD-1575,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-03,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-10,2026-05-15,3.0
+ORD-1576,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-23,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-30,2026-03-29,3.0
+ORD-1577,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-07-05,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-07-12,2026-07-13,1.0
+ORD-1578,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-21,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-25,2026-04-24,4.0
+ORD-1579,CLI-01, Juan Perez ,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-02-22,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,45.0,10.0,2026-02-27,2026-02-26,5.0
+ORD-1580,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-22,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-26,2026-05-26,4.0
+ORD-1581,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-15,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-19,2026-03-21,1.0
+ORD-1582,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-04,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-11,2026-05-11,4.0
+ORD-1583,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-20,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-06-27,2026-06-24,4.0
+ORD-1584,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-28,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,8.8,6.5,2026-05-05,2026-05-10,4.0
+ORD-1585,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-28,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-05-05,2026-05-03,3.0
+ORD-1586,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-24,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-07-01,2026-07-04,3.0
+ORD-1587,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-17,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-24,2026-06-29,2.0
+ORD-1588,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-25,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-01,2026-06-01,5.0
+ORD-1589,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-18,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-24,2026-03-28,2.0
+ORD-1590,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-01,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-08,2026-04-06,3.0
+ORD-1591,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-27,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-03,2026-06-03,5.0
+ORD-1592,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-12,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-06-19,2026-06-24,3.0
+ORD-1593,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-22,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-26,2026-05-26,4.0
+ORD-1594,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-05,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-09,2026-04-08,5.0
+ORD-1595,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-07,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-11,2026-06-10,4.0
+ORD-1596,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-03,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-07,2026-04-07,5.0
+ORD-1597,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-20,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-02-25,2026-02-27,3.0
+ORD-1598,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-26,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-07-03,2026-07-06,3.0
+ORD-1599,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-09,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-16,2026-05-16,5.0
+ORD-1600,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-27,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-03,2026-03-05,1.0
+ORD-1601,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-21,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-28,2026-03-30,1.0
+ORD-1602,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-06,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-10,2026-06-08,5.0
+ORD-1603,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-30,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-07,2026-07-08,1.0
+ORD-1604,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-05,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-12,2026-05-12,
+ORD-1605,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-12,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-19,2026-06-24,3.0
+ORD-1606,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-28,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-02,2026-05-03,2.0
+ORD-1607,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-04,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-11,2026-05-16,3.0
+ORD-1608,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-09,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-16,,
+ORD-1609,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-13,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-17,2026-06-16,4.0
+ORD-1610,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-11,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-15,2026-05-16,2.0
+ORD-1611,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-22,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-26,2026-05-26,4.0
+ORD-1612,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-24,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-04-28,2026-04-28,4.0
+ORD-1613,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-24,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-28,2026-05-28,4.0
+ORD-1614,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-01,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-08,2026-06-11,3.0
+ORD-1615,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-01,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-08,2026-06-13,2.0
+ORD-1616,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-31,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-07,2026-04-12,3.0
+ORD-1617,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-03,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-10,2026-05-10,4.0
+ORD-1618,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-03,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-10,2026-04-08,3.0
+ORD-1619,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-24,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-28,2026-04-28,5.0
+ORD-1620,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-28,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-04,2026-06-07,2.0
+ORD-1621,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-09,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-16,2026-04-15,4.0
+ORD-1622,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-29,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-05,2026-06-10,2.0
+ORD-1623,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-30,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-06,2026-06-09,4.0
+ORD-1624,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-10,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-17,2026-04-16,4.0
+ORD-1625,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-15,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-22,2026-04-19,4.0
+ORD-1626,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-03,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,8.8,6.5,2026-05-10,2026-05-15,4.0
+ORD-1627,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-15,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-19,2026-03-21,1.0
+ORD-1628,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-31,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-07,2026-06-12,2.0
+ORD-1629,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-23,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-30,2026-04-01,1.0
+ORD-1630,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-10,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-17,2026-04-16,5.0
+ORD-1631,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-18,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-25,2026-06-28,2.0
+ORD-1632,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-12,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-19,2026-04-18,5.0
+ORD-1633,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-13,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-19,2026-03-23,2.0
+ORD-1634,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-21,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-28,2026-04-27,5.0
+ORD-1635,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-03,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-08,2026-03-10,3.0
+ORD-1636,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-05,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-12,2026-04-10,5.0
+ORD-1637,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-30,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-07,2026-05-07,5.0
+ORD-1638,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-08,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-15,2026-03-14,3.0
+ORD-1639,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-24,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-31,2026-05-31,4.0
+ORD-1640,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-10,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-17,2026-03-16,3.0
+ORD-1641,CLI-12,Andrea Paredes,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-03,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.15,10.0,2026-06-07,2026-06-06,4.0
+ORD-1642,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-05,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-12,2026-06-12,4.0
+ORD-1643,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-04,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-11,2026-06-10,4.0
+ORD-1644,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-09,2026-05-09,5.0
+ORD-1645,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-31,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-06-04,2026-06-03,5.0
+ORD-1646,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-17,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-21,2026-06-20,4.0
+ORD-1647,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-20,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-04-27,2026-04-28,2.0
+ORD-1648,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-03,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-10,2026-06-11,1.0
+ORD-1649,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-26,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-03-30,2026-03-29,4.0
+ORD-1650,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-27,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-04,2026-03-03,4.0
+ORD-1651,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-21,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-25,2026-05-26,2.0
+ORD-1652,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-02,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-06,2026-05-05,3.0
+ORD-1653,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-14,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-04-18,2026-04-17,5.0
+ORD-1654,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-13,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-05-17,2026-05-18,
+ORD-1655,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-26,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-04-30,,
+ORD-1656,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-26,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-04-02,,
+ORD-1657,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-15,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-22,2026-06-27,3.0
+ORD-1658,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-12,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-05-19,2026-05-24,2.0
+ORD-1659,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-19,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-04-26,2026-04-26,
+ORD-1660,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-07-06,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-10,,
+ORD-1661,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-26,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-30,2026-04-01,2.0
+ORD-1662,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-28,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-04,2026-06-09,3.0
+ORD-1663,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-12,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-19,2026-05-20,2.0
+ORD-1664,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-26,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-30,2026-03-29,5.0
+ORD-1665,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-17,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-21,2026-05-22,2.0
+ORD-1666,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-07-03,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-07-10,2026-07-11,1.0
+ORD-1667,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-03,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-10,2026-04-09,4.0
+ORD-1668,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-06-14,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-21,2026-06-24,4.0
+ORD-1669,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-17,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-03-24,2026-03-24,
+ORD-1670,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-03,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-05-07,2026-05-05,4.0
+ORD-1671,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-19,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-26,2026-06-27,1.0
+ORD-1672,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-21,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-25,2026-06-27,1.0
+ORD-1673,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-01,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-08,2026-05-09,2.0
+ORD-1674,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-06-03,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-10,2026-06-13,4.0
+ORD-1675,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-12,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-16,2026-05-17,2.0
+ORD-1676,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-14,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-18,2026-03-20,1.0
+ORD-1677,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-21,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-28,2026-05-03,3.0
+ORD-1678,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-05-28,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-04,2026-06-02,5.0
+ORD-1679,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-26,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-04-02,,
+ORD-1680,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-28,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-05,2026-07-10,3.0
+ORD-1681,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-10,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-14,2026-03-13,5.0
+ORD-1682,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-08,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-15,2026-03-17,1.0
+ORD-1683,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-19,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-26,2026-06-26,5.0
+ORD-1684,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-29,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-06,2026-05-04,3.0
+ORD-1685,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-15,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-22,2026-06-22,5.0
+ORD-1686,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-13,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-20,2026-05-19,3.0
+ORD-1687,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-03-13,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-19,2026-03-23,2.0
+ORD-1688,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-02-28,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-06,2026-03-10,2.0
+ORD-1689,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-16,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-20,2026-04-19,4.0
+ORD-1690,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-07,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-12,2026-03-11,4.0
+ORD-1691,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-02-25,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-01,2026-03-03,1.0
+ORD-1692,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-27,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-03,2026-05-31,3.0
+ORD-1693,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-09,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-13,2026-05-13,4.0
+ORD-1694,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-03,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-07,2026-03-09,1.0
+ORD-1695,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-15,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-19,2026-06-17,5.0
+ORD-1696,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-20,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-06-27,2026-06-28,1.0
+ORD-1697,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-26,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-04-30,2026-04-30,4.0
+ORD-1698,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-06,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-10,2026-05-10,4.0
+ORD-1699,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-05,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-03-10,2026-03-12,3.0
+ORD-1700,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-07,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-14,2026-05-14,5.0
+ORD-1701,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-19,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-23,2026-04-21,4.0
+ORD-1702,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-05,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-09,2026-05-09,4.0
+ORD-1703,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-06,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-13,2026-06-18,2.0
+ORD-1704,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-04,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-11,2026-03-13,1.0
+ORD-1705,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-07,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-14,2026-06-13,4.0
+ORD-1706,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-26,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-02,2026-04-01,5.0
+ORD-1707,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-19,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-06-26,2026-06-27,1.0
+ORD-1708,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-02,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,15,12.6,6.5,2026-06-09,2026-06-14,2.0
+ORD-1709,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-05,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-09,2026-03-08,5.0
+ORD-1710,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-17,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-24,2026-06-27,2.0
+ORD-1711,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-02,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-06,2026-04-05,4.0
+ORD-1712,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-20,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-05-27,2026-06-01,2.0
+ORD-1713,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-27,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-04,2026-05-02,3.0
+ORD-1714,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-18,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-25,2026-04-24,4.0
+ORD-1715,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-28,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-02,,
+ORD-1716,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-16,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-23,2026-06-20,3.0
+ORD-1717,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-26,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-06-02,2026-06-07,3.0
+ORD-1718,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-19,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-23,2026-06-22,4.0
+ORD-1719,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-23,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-30,2026-06-04,3.0
+ORD-1720,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-26,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-02,2026-06-01,4.0
+ORD-1721,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-01,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-08,2026-05-09,2.0
+ORD-1722,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-04,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-11,2026-06-08,3.0
+ORD-1723,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-01,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-08,2026-07-09,1.0
+ORD-1724,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-15,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-22,2026-06-22,4.0
+ORD-1725,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-15,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-22,2026-05-27,3.0
+ORD-1726,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-05-07,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-05-14,2026-05-15,2.0
+ORD-1727,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-25,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-01,2026-05-29,3.0
+ORD-1728,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-24,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-28,2026-03-27,5.0
+ORD-1729,CLI-07,Robotica Peru EIRL,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-03,Lima,Lima,San Isidro,15036,VEN-03,Luis Ramirez,20,12.0,10.0,2026-05-07,2026-05-06,3.0
+ORD-1730,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-15,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-19,2026-03-21,1.0
+ORD-1731,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-28,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-04-01,2026-04-03,2.0
+ORD-1732,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-13,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-20,2026-06-25,3.0
+ORD-1733,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-28,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-01,2026-03-31,4.0
+ORD-1734,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-02-25,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-03-03,2026-03-07,2.0
+ORD-1735,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-31,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-04,2026-04-03,4.0
+ORD-1736,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-04,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-07-11,2026-07-16,3.0
+ORD-1737,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-25,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-04-29,2026-04-29,4.0
+ORD-1738,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-07,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-14,,
+ORD-1739,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-08,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-15,2026-06-15,5.0
+ORD-1740,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-29,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-03,,
+ORD-1741,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-20,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,1,28.0,12.0,2026-05-24,2026-05-25,2.0
+ORD-1742,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-04-29,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-06,2026-05-04,3.0
+ORD-1743,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-21,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-28,2026-06-26,5.0
+ORD-1744,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-30,Huancayo,Junin,Huancayo,12001,VEN-05,Jorge Salazar,3,18.0,19.5,2026-04-06,2026-04-05,5.0
+ORD-1745,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-01,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-04-08,2026-04-07,3.0
+ORD-1746,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-18,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-22,2026-03-24,1.0
+ORD-1747,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-18,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-22,2026-03-24,1.0
+ORD-1748,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-27,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-03,2026-06-08,3.0
+ORD-1749,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-26,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-03,2026-05-03,
+ORD-1750,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-09,2026-07-14,3.0
+ORD-1751,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-28,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-05,2026-07-10,3.0
+ORD-1752,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-14,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-04-21,2026-04-22,2.0
+ORD-1753,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-07,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-11,2026-05-11,4.0
+ORD-1754,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-14,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-21,2026-06-20,4.0
+ORD-1755,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-23,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-30,2026-07-03,3.0
+ORD-1756,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-23,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-05-30,2026-05-27,3.0
+ORD-1757,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-27,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-05-04,2026-05-02,3.0
+ORD-1758,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-28,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-05-05,2026-05-10,3.0
+ORD-1759,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-05,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-09,2026-03-08,5.0
+ORD-1760,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-28,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-06-04,2026-06-04,
+ORD-1761,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-13,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-20,2026-06-23,3.0
+ORD-1762,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-20,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-27,2026-04-27,5.0
+ORD-1763,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-12,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-19,2026-04-24,3.0
+ORD-1764,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-07-06,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-13,2026-07-10,4.0
+ORD-1765,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-20,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-24,2026-03-26,1.0
+ORD-1766,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-24,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-28,2026-03-27,5.0
+ORD-1767,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-13,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-04-20,2026-04-19,5.0
+ORD-1768,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-06-08,Lima,Lima,Cercado,15001,VEN-04,Rosa Quispe,20,9.9,15.0,2026-06-12,2026-06-13,
+ORD-1769,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-26,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-04-30,2026-04-30,4.0
+ORD-1770,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-22,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-05-29,2026-06-01,4.0
+ORD-1771,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-30,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-06-03,2026-06-03,4.0
+ORD-1772,CLI-05,Electro Andina SAC,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-30,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,50,13.2,15.6,2026-05-07,2026-05-08,2.0
+ORD-1773,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-17,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-02-22,2026-02-21,4.0
+ORD-1774,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-11,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-15,2026-04-13,4.0
+ORD-1775,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-27,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-03,2026-06-08,2.0
+ORD-1776,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-13,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-20,2026-06-25,3.0
+ORD-1777,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-07,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-06-14,2026-06-15,1.0
+ORD-1778,CLI-01,Juan Perez,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-16,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,3,5.5,8.0,2026-05-20,2026-05-20,4.0
+ORD-1779,CLI-03,Tech Solutions,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-05,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,5,7.0,15.6,2026-06-12,2026-06-15,3.0
+ORD-1780,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-26,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-30,2026-04-28,4.0
+ORD-1781,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-27,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-04,2026-05-04,4.0
+ORD-1782,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-07,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-11,2026-03-13,1.0
+ORD-1783,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-17,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-24,2026-03-23,3.0
+ORD-1784,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-03,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-10,2026-06-10,4.0
+ORD-1785,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-01,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-06-08,2026-06-13,2.0
+ORD-1786,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-10,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-17,2026-06-22,3.0
+ORD-1787,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-11,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-18,2026-04-17,4.0
+ORD-1788,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-08,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-15,2026-05-15,5.0
+ORD-1789,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-19,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-23,2026-03-25,3.0
+ORD-1790,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-03,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-05-07,2026-05-05,4.0
+ORD-1791,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-05,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-12,2026-04-11,4.0
+ORD-1792,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-12,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-16,2026-06-18,1.0
+ORD-1793,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-01,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-08,2026-06-13,3.0
+ORD-1794,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-20,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,4,5.5,15.6,2026-03-27,2026-03-27,5.0
+ORD-1795,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-02-25,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-04,2026-03-06,1.0
+ORD-1796,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-01,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-08,2026-05-06,3.0
+ORD-1797,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-22,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-29,2026-04-28,4.0
+ORD-1798,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-03,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-10,2026-05-15,3.0
+ORD-1799,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-15,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-22,2026-04-19,4.0
+ORD-1800,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-08,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-12,2026-06-11,4.0
+ORD-1801,CLI-08,Diego Flores,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-07,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,5.78,10.4,2026-05-14,2026-05-14,5.0
+ORD-1802,CLI-03,  Tech Solutions ,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-02-19,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,20,28.0,15.0,2026-02-25,2026-03-01,2.0
+ORD-1803,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-15,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-05-22,2026-05-22,5.0
+ORD-1804,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-16,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-23,2026-06-26,2.0
+ORD-1805,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-17,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-21,2026-04-20,4.0
+ORD-1806,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-19,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-23,2026-05-24,2.0
+ORD-1807,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-05,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-12,2026-05-12,
+ORD-1808,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-19,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-23,2026-04-22,4.0
+ORD-1809,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-03-24,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-03-28,2026-03-27,5.0
+ORD-1810,CLI-05,Electro Andina SAC,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-27,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,5,5.5,7.8,2026-05-04,2026-05-04,
+ORD-1811,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-07-03,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-07-10,2026-07-13,2.0
+ORD-1812,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-15,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-19,2026-03-21,2.0
+ORD-1813,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-07-02,Chiclayo,Lambayeque,Chiclayo,14001,VEN-03,Luis Ramirez,3,7.0,6.5,2026-07-09,2026-07-14,3.0
+ORD-1814,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-23,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-30,2026-04-29,4.0
+ORD-1815,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-05-19,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-05-23,2026-05-23,4.0
+ORD-1816,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-26,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-04-02,2026-04-01,3.0
+ORD-1817,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-21,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-25,2026-05-24,3.0
+ORD-1818,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-12,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-19,2026-05-19,
+ORD-1819,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-26,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,7.0,8.0,2026-05-30,2026-05-29,5.0
+ORD-1820,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-12,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-19,,
+ORD-1821,CLI-02,Maria Lopez,Final,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-06-05,Arequipa,Arequipa,Arequipa,4001,VEN-03,Luis Ramirez,1,7.15,7.8,2026-06-12,2026-06-12,4.0
+ORD-1822,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-18,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-04-22,2026-04-20,4.0
+ORD-1823,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-18,2026-06-17,4.0
+ORD-1824,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-01,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-05,2026-06-07,1.0
+ORD-1825,CLI-05,Electro Andina SAC,Empresa,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-06-23,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,3,8.0,13.0,2026-06-30,2026-07-05,3.0
+ORD-1826,CLI-12,Andrea Paredes,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-01,Lima,Lima,Cercado,15001,VEN-02,Ana Torres,2,5.5,8.0,2026-06-05,2026-06-07,1.0
+ORD-1827,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-06-21,2026-06-18,4.0
+ORD-1828,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-22,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-26,2026-05-27,2.0
+ORD-1829,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-07,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,5,14.25,13.0,2026-06-14,2026-06-14,5.0
+ORD-1830,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-15,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-22,2026-04-22,5.0
+ORD-1831,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-04-21,Cusco,Cusco,Cusco,8001,VEN-01,Carlos Gomez,10,28.0,10.4,2026-04-28,2026-05-03,3.0
+ORD-1832,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-23,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-06-30,2026-06-27,4.0
+ORD-1833,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-15,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-06-22,2026-06-19,4.0
+ORD-1834,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-21,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-25,2026-03-27,1.0
+ORD-1835,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-07,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-11,2026-06-09,5.0
+ORD-1836,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-19,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-23,2026-06-21,5.0
+ORD-1837,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-03,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-05-10,2026-05-08,5.0
+ORD-1838,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-22,Piura,Piura,Piura,20001,VEN-05,Jorge Salazar,2,14.25,6.5,2026-06-29,2026-06-27,5.0
+ORD-1839,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-15,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-22,2026-03-27,3.0
+ORD-1840,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-17,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-24,2026-03-26,1.0
+ORD-1841,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-09,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,8.8,6.5,2026-05-16,2026-05-21,4.0
+ORD-1842,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-16,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-20,2026-05-19,3.0
+ORD-1843,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-01,Cusco,Cusco,Cusco,8001,VEN-05,Jorge Salazar,10,7.0,7.8,2026-05-08,2026-05-08,4.0
+ORD-1844,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-15,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-22,2026-04-20,5.0
+ORD-1845,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-21,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-28,,
+ORD-1846,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-07-08,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-07-12,,
+ORD-1847,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-27,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-03,2026-03-05,1.0
+ORD-1848,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-23,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-30,,
+ORD-1849,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-14,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-21,2026-06-18,3.0
+ORD-1850,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-07-01,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-07-05,2026-07-03,5.0
+ORD-1851,CLI-06,Rosa Medina,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-09,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,2,15.0,7.8,2026-06-16,2026-06-19,2.0
+ORD-1852,CLI-04,Luis Vargas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-06-11,Lima,Lima,Miraflores,15074,VEN-03,Luis Ramirez,2,11.4,6.0,2026-06-15,,
+ORD-1853,CLI-03,Tech Solutions,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-03-11,Trujillo,La Libertad,Trujillo,13001,VEN-05,Jorge Salazar,5,5.22,13.0,2026-03-18,2026-03-17,3.0
+ORD-1854,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-05-05,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-05-09,2026-05-07,4.0
+ORD-1855,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-15,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-22,2026-06-19,3.0
+ORD-1856,CLI-12,Andrea Paredes,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-27,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,3,12.0,15.0,2026-05-31,2026-05-31,4.0
+ORD-1857,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-10,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-05-14,2026-05-15,2.0
+ORD-1858,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-03,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-07,2026-03-06,5.0
+ORD-1859,CLI-09,Innova Labs,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-26,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,1,28.0,13.0,2026-07-03,2026-06-30,4.0
+ORD-1860,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-27,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-05-01,2026-04-29,4.0
+ORD-1861,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-12,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,45.0,7.8,2026-06-19,2026-06-22,2.0
+ORD-1862,CLI-08,Diego Flores,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-04-19,Chiclayo,Lambayeque,Chiclayo,14001,VEN-01,Carlos Gomez,3,16.5,10.4,2026-04-26,2026-04-24,3.0
+ORD-1863,CLI-04,Luis Vargas,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-15,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,2,45.0,10.0,2026-04-19,2026-04-19,5.0
+ORD-1864,CLI-02,Maria Lopez,Final,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-16,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,3,16.5,7.8,2026-03-23,2026-03-22,5.0
+ORD-1865,CLI-09,Innova Labs,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-13,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,3,12.6,10.4,2026-05-20,2026-05-25,2.0
+ORD-1866,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-04,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-08,2026-03-10,1.0
+ORD-1867,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-11,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-18,2026-04-17,4.0
+ORD-1868,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-30,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-07-04,2026-07-03,4.0
+ORD-1869,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-13,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-20,2026-05-25,3.0
+ORD-1870,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-08,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-05-15,2026-05-14,3.0
+ORD-1871,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-07,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-04-14,2026-04-14,
+ORD-1872,CLI-02,Maria Lopez,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-07,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,2,7.6,7.8,2026-03-14,2026-03-16,1.0
+ORD-1873,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-02,Lima,Lima,Cercado,15001,VEN-05,Jorge Salazar,10,30.8,15.0,2026-05-06,2026-05-07,2.0
+ORD-1874,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-06,Modulo Rele 5V,Actuadores,Reles,2026-03-14,Cusco,Cusco,Cusco,8001,VEN-02,Ana Torres,1,6.5,19.5,2026-03-21,,
+ORD-1875,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-16,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-05-23,2026-05-22,4.0
+ORD-1876,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-14,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-18,2026-03-20,2.0
+ORD-1877,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-15,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-19,2026-03-18,5.0
+ORD-1878,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-05-01,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,1,7.6,10.4,2026-05-08,2026-05-06,3.0
+ORD-1879,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-03-27,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,10,42.75,5.0,2026-03-31,2026-04-02,2.0
+ORD-1880,CLI-01,Juan Perez,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-05-31,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,5,28.0,12.0,2026-06-04,2026-06-05,2.0
+ORD-1881,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-07,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-11,2026-03-13,3.0
+ORD-1882,CLI-04,Luis Vargas,Final,PROD-07,Servomotor SG90,Actuadores,Motores,2026-03-21,Lima,Lima,Miraflores,15074,VEN-05,Jorge Salazar,2,9.45,12.0,2026-03-25,2026-03-24,5.0
+ORD-1883,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-14,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-18,2026-05-17,3.0
+ORD-1884,CLI-12,Andrea Paredes,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-21,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,2,7.0,10.0,2026-03-25,2026-03-27,3.0
+ORD-1885,CLI-10,Carla Rojas,Final,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-06-07,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,5,5.78,13.0,2026-06-14,2026-06-15,1.0
+ORD-1886,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-29,Chiclayo,Lambayeque,Chiclayo,14001,VEN-05,Jorge Salazar,1,7.35,10.4,2026-07-06,2026-07-07,1.0
+ORD-1887,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-03-09,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,10,12.0,8.0,2026-03-14,2026-03-13,4.0
+ORD-1888,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-03,Lima,Lima,San Isidro,15036,VEN-04,Rosa Quispe,2,7.35,8.0,2026-04-07,2026-04-06,4.0
+ORD-1889,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-28,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-04-04,2026-04-09,3.0
+ORD-1890,CLI-09,Innova Labs,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-16,Huancayo,Junin,Huancayo,12001,VEN-04,Rosa Quispe,50,45.0,13.0,2026-04-23,2026-04-20,4.0
+ORD-1891,CLI-03,Tech Solutions,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-04-05,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,10,12.0,19.5,2026-04-12,2026-04-10,5.0
+ORD-1892,CLI-10,Carla Rojas,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-05-03,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,3,11.4,19.5,2026-05-10,2026-05-15,3.0
+ORD-1893,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-14,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-18,,
+ORD-1894,CLI-03,Tech Solutions,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-06-14,Trujillo,La Libertad,Trujillo,13001,VEN-02,Ana Torres,50,8.55,15.6,2026-06-21,2026-06-24,4.0
+ORD-1895,CLI-11,Mecatronica del Sur SRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-12,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,2,30.8,13.0,2026-06-19,2026-06-24,3.0
+ORD-1896,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-22,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-06-26,2026-06-24,5.0
+ORD-1897,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-02,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-09,2026-06-09,4.0
+ORD-1898,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-06-05,Piura,Piura,Piura,20001,VEN-02,Ana Torres,4,7.7,6.5,2026-06-12,2026-06-11,4.0
+ORD-1899,CLI-10,Carla Rojas,Final,PROD-05,Sensor Ultrasonico HC-SR04,Sensores,Distancia,2026-03-23,Arequipa,Arequipa,Arequipa,4001,VEN-05,Jorge Salazar,2,8.4,7.8,2026-03-30,2026-04-04,3.0
+ORD-1900,CLI-07,Robotica Peru EIRL,Empresa,PROD-10,Sensor PIR HC-SR501,Sensores,Movimiento,2026-04-26,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,10,5.78,10.0,2026-04-30,2026-04-30,4.0
+ORD-1901,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-05-15,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-05-19,,
+ORD-1902,CLI-07,Robotica Peru EIRL,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-03-17,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,7.0,10.0,2026-03-21,2026-03-23,1.0
+ORD-1903,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-28,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-06-01,2026-05-31,3.0
+ORD-1904,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-05,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-09,2026-06-08,4.0
+ORD-1905,CLI-09,Innova Labs,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-09,Huancayo,Junin,Huancayo,12001,VEN-01,Carlos Gomez,25,18.0,15.6,2026-04-16,2026-04-16,5.0
+ORD-1906,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-05,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-12,2026-06-12,4.0
+ORD-1907,CLI-07,Robotica Peru EIRL,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-19,Lima,Lima,San Isidro,15036,VEN-01,Carlos Gomez,5,30.8,15.0,2026-06-23,2026-06-22,4.0
+ORD-1908,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-19,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-02-24,2026-02-26,3.0
+ORD-1909,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-03,Piura,Piura,Piura,20001,VEN-01,Carlos Gomez,3,47.25,10.4,2026-04-10,2026-04-10,
+ORD-1910,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-13,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-20,2026-04-19,4.0
+ORD-1911,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-06-23,Cusco,Cusco,Cusco,8001,VEN-03,Luis Ramirez,3,16.5,19.5,2026-06-30,2026-06-30,4.0
+ORD-1912,CLI-06,Rosa Medina,Final,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-04-23,Piura,Piura,Piura,20001,VEN-04,Rosa Quispe,1,45.0,19.5,2026-04-30,2026-05-01,2.0
+ORD-1913,CLI-07,Robotica Peru EIRL,Empresa,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-04-24,Lima,Lima,San Isidro,15036,VEN-02,Ana Torres,3,19.8,5.0,2026-04-28,,
+ORD-1914,CLI-05,Electro Andina SAC,Empresa,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-27,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,7.0,10.4,2026-06-03,2026-06-02,3.0
+ORD-1915,CLI-04,Luis Vargas,Final,PROD-04,Raspberry Pi Pico,Microcontroladores,Placas,2026-03-08,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,3,17.1,12.0,2026-03-12,2026-03-11,5.0
+ORD-1916,CLI-01,Juan Perez,Empresa,PROD-07,Servomotor SG90,Actuadores,Motores,2026-04-29,Lima,Lima,Cercado,15001,VEN-03,Luis Ramirez,10,8.55,5.0,2026-05-03,2026-05-01,4.0
+ORD-1917,CLI-07,Robotica Peru EIRL,Empresa,PROD-01,Arduino Uno R3,Microcontroladores,Placas,2026-06-30,Lima,Lima,San Isidro,15036,VEN-05,Jorge Salazar,10,47.25,8.0,2026-07-04,2026-07-02,5.0
+ORD-1918,CLI-01,Juan Perez,Empresa,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-28,Lima,Lima,Cercado,15001,VEN-01,Carlos Gomez,15,13.2,12.0,2026-03-04,2026-03-06,1.0
+ORD-1919,CLI-08,Diego Flores,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-04,Chiclayo,Lambayeque,Chiclayo,14001,VEN-04,Rosa Quispe,5,7.7,10.4,2026-05-11,2026-05-11,
+ORD-1920,CLI-05,Electro Andina SAC,Empresa,PROD-08,Pantalla OLED 0.96,Displays,Pantallas,2026-03-27,Cusco,Cusco,Cusco,8001,VEN-04,Rosa Quispe,10,15.0,13.0,2026-04-03,2026-04-02,4.0
+ORD-1921,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-06,Lima,Lima,Miraflores,15074,VEN-02,Ana Torres,4,7.35,15.0,2026-05-10,2026-05-09,3.0
+ORD-1922,CLI-02,Maria Lopez,Final,PROD-02,Sensor DHT11,Sensores,Temperatura,2026-02-16,Arequipa,Arequipa,Arequipa,4001,VEN-02,Ana Torres,2,12.5,5.0,2026-02-21,2026-02-23,3.0
+ORD-1923,CLI-06,Rosa Medina,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-25,Piura,Piura,Piura,20001,VEN-03,Luis Ramirez,1,6.65,19.5,2026-06-01,2026-06-01,5.0
+ORD-1924,CLI-02,Maria Lopez,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-04-07,Arequipa,Arequipa,Arequipa,4001,VEN-04,Rosa Quispe,1,7.0,19.5,2026-04-14,2026-04-13,4.0
+ORD-1925,CLI-04,Luis Vargas,Final,PROD-09,Protoboard 830 puntos,Accesorios,Prototipado,2026-05-21,Lima,Lima,Miraflores,15074,VEN-01,Carlos Gomez,4,6.65,6.0,2026-05-25,2026-05-25,4.0
+ORD-1926,CLI-03,Tech Solutions,Empresa,PROD-03,ESP32 Wi-Fi,Microcontroladores,Placas,2026-06-12,Trujillo,La Libertad,Trujillo,13001,VEN-01,Carlos Gomez,2,30.8,19.5,2026-06-19,2026-06-16,3.0
